@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ellemental | The Girl Beneath the Sands</title>
+  <meta name="description" content="Ellemental: a dystopian mystery-fantasy about Elle, a girl whose elemental powers are a crime in the King's desert kingdom. An IST 130 capstone concept by Daniel Magid-Slav.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Metamorphous&family=Uncial+Antiqua&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Top navigation: same order as the sections below ===== -->
+  <header class="site-nav" id="top">
+    <a class="brand" href="#top" aria-label="Back to top">Ellemental</a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#ellemental">Ellemental</a></li>
+        <li><a href="#book-of-knowledge">The Book of Knowledge</a></li>
+        <li><a href="#the-code">The Code</a></li>
+        <li><a href="#behind-the-story">Behind the Story</a></li>
+        <li><a href="#big-screen">Elle on the Big Screen</a></li>
+        <li><a href="#behind-the-scenes">Behind the Scenes: The Creation of Ellemental</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== Opening banner ===== -->
+  <section class="hero" aria-label="Introduction">
+    <div class="hero-text">
+      <p class="eyebrow">The elements belong to the Crown.</p>
+      <h1>Ellemental</h1>
+      <p class="hero-sub">Fire. Water. Earth. Wind.<br>They were gifts once. Now they are crimes.</p>
+      <a class="hero-cta" href="#ellemental">Hear the mountains whisper</a>
+    </div>
+    <img class="hero-img" src="assets/img/cover-triumph-of-elle.jpg" alt="Book cover for Ellemental: The Triumph of Elle. A cloaked girl stands on desert rock before a spired fortress as golden elemental light coils around her.">
+  </section>
+
+  <main>
+
+    <!-- ===== 1. Ellemental (Assignment 6: Origin Story) ===== -->
+    <section id="ellemental" class="section">
+      <p class="section-num">I</p>
+      <h2>Ellemental</h2>
+      <p class="lede">Told by Elle herself. An adventure fantasy set in a dystopian world of mystery, where the desert remembers what the King wants forgotten.</p>
+
+      <article class="story">
+        <h3>Ellemental: The Girl Beneath the Sands</h3>
+        <p class="dropcap">I was seventeen the first time the mountains whispered my name.</p>
+        <p>At first, I thought it was the wind. The desert had always been loud at night. Sand hissed against stone. Ancient trees groaned beneath the weight of their branches. Far beyond our village, the mountains cracked and shifted as the temperature fell.</p>
+        <p>But this was different.</p>
+        <p class="whisper">Elle.</p>
+        <p>I froze. The lantern in my hand flickered.</p>
+        <p class="whisper">Elle.</p>
+        <p>The voice came from beneath the earth.</p>
+        <p>I looked toward the city behind me. Thousands of lights burned along the palace walls, each one carefully controlled by the King's engineers. No house was allowed to burn a lamp after midnight. No one was allowed outside the walls after the final bell.</p>
+        <p>The King's law was simple:</p>
+        <blockquote class="decree">The elements belong to the Crown.</blockquote>
+        <p>Fire. Water. Earth. Wind.</p>
+        <p>They had once been gifts given to humanity, according to the stories my grandmother told me.</p>
+        <p>Now they were crimes.</p>
+        <p>Anyone caught using elemental magic without permission disappeared.</p>
+        <p>My mother had disappeared twelve years ago.</p>
+        <p>I had never been told why.</p>
+        <p>I tightened my grip around the lantern.</p>
+        <p>Then the ground moved.</p>
+        <p>A thin crack appeared beneath my boots. Gold light spilled through it.</p>
+        <p>I stumbled backward. The crack widened.</p>
+        <p>A stone rose from the sand. Then another. Then another.</p>
+        <p>They floated around me, slowly circling my body.</p>
+        <p>I stared at them.</p>
+        <p>"No," I whispered.</p>
+        <p>One of the stones drifted toward my hand.</p>
+        <p class="to-be-continued">The story continues&hellip;</p>
+      </article>
+    </section>
+
+    <!-- ===== 2. The Book of Knowledge (Assignment 7: Audience Touchpoint) ===== -->
+    <section id="book-of-knowledge" class="section">
+      <p class="section-num">II</p>
+      <h2>The Book of Knowledge</h2>
+      <p class="lede">Outside the King's walls, readers can step into the story through an AI roleplay companion and a short series of posts. Every word of it is honest about what it is: a machine telling stories, not a person.</p>
+
+      <div class="chatbot" id="chatbot">
+        <div class="chat-header">
+          <span class="chat-dot" aria-hidden="true"></span>
+          <span id="chat-title">The Ellemental Companion</span>
+          <span class="ai-badge" title="You are talking to an AI, not a person">AI</span>
+        </div>
+        <div class="chat-log" id="chat-log" aria-live="polite"></div>
+        <div class="chat-chips" id="chat-chips"></div>
+        <form class="chat-form" id="chat-form" autocomplete="off">
+          <label for="chat-input" class="visually-hidden">Message the companion</label>
+          <input id="chat-input" type="text" placeholder="Speak to the companion..." maxlength="300">
+          <button type="submit">Send</button>
+        </form>
+        <p class="chat-note">An AI roleplay companion that runs entirely in your browser. Nothing you type is saved or sent anywhere.</p>
+      </div>
+
+      <h3 class="sub">Questions travelers ask</h3>
+      <div class="faq">
+        <details>
+          <summary>What characters can I roleplay as?</summary>
+          <p>Any character your imagination dares to wake. Play a warrior, a rogue, a wizard, or one of the Crown's own engineers, or create someone entirely new. The path is yours to walk.</p>
+        </details>
+        <details>
+          <summary>Can I create my own fantasy story?</summary>
+          <p>You can. You are the author of your own journey. Build your own world, shape its conflicts, and decide how it unfolds. I will help bring your ideas to life, one choice at a time.</p>
+        </details>
+        <details>
+          <summary>Can I change my character or story whenever I want?</summary>
+          <p>Whenever you want. Every story can turn without warning, the way the sands shift at night. Change your character, wander into a new land, or rewrite your tale whenever inspiration strikes.</p>
+        </details>
+        <details>
+          <summary>Can you help me come up with a character if I don't have an idea?</summary>
+          <p>Every legend begins somewhere. Tell me what kind of world calls to you, and we'll shape your character together: their appearance, their personality, their magic, their past, and the quest that waits for them.</p>
+        </details>
+        <details class="boundary">
+          <summary>Can you tell me what a real person is thinking or feeling?</summary>
+          <p>Even the wisest oracle cannot read a real person's mind. I can help you explore possibilities or roleplay a fictional conversation, but I can't know someone's private thoughts or feelings. For real-life concerns, it's best to speak with that person directly.</p>
+        </details>
+      </div>
+
+      <h3 class="sub">Dispatches from beyond the walls</h3>
+      <div class="posts">
+        <figure class="post">
+          <img src="assets/img/post-1-who-will-you-become.jpg" alt="Three adventurers, a hooded rogue, an armored warrior and a mage wreathed in blue magic, stand in a torchlit stone courtyard.">
+          <figcaption>
+            <p>Who will you become? A fearless warrior, a mysterious rogue, or a mage who hides her power from the Crown? Here, you choose your identity and your destiny. Your story begins with your imagination.</p>
+            <p class="tags">#FantasyRoleplay #CreateYourCharacter</p>
+          </figcaption>
+        </figure>
+        <figure class="post">
+          <img src="assets/img/post-2-a-world-waiting.jpg" alt="A night landscape of floating islands drifting above a castle and a glowing, overgrown forest.">
+          <figcaption>
+            <p>A world waiting to be discovered. Enchanted forests, forgotten kingdoms, and ancient secrets buried beneath the sand. Build a world of your own and decide what mysteries lie within it.</p>
+            <p class="tags">#Worldbuilding #FantasyWorld</p>
+          </figcaption>
+        </figure>
+        <figure class="post">
+          <img src="assets/img/post-3-your-story.jpg" alt="A lone figure stands before a massive stone gate as a swirl of elemental light glows on the far side.">
+          <figcaption>
+            <p>Your story. Your choices. Your destiny. Every great adventure begins somewhere. Step past the gate, face the unknown, and discover where your choices lead. Are you ready to begin?</p>
+            <p class="tags">#FantasyAdventure #AIChatbot</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== 3. The Code (Assignment 12: Ethics Statement) ===== -->
+    <section id="the-code" class="section">
+      <p class="section-num">III</p>
+      <h2>The Code</h2>
+      <p class="lede">The King hid the elements from his people. This project hides nothing. These are the rules for how AI may touch this story.</p>
+
+      <div class="ethics">
+        <article>
+          <h3><span>1</span> AI Use Policy</h3>
+          <p>AI tools are strictly prohibited from generating, inventing, or controlling core creative assets, including narrative plot lines, character arcs, thematic elements, or original dialogue. Human creators retain absolute authority over all creative, story, and artistic decisions. AI tool usage is restricted exclusively to administrative, organizational, and structural support, such as storyboarding organization, formatting outlines, and managing workflow schedules.</p>
+        </article>
+        <article>
+          <h3><span>2</span> Disclosure Practice</h3>
+          <p>We maintain total transparency regarding tool usage. Readers and viewers are explicitly informed that no AI was involved in the narrative or creative development of this project. A clear disclosure notice confirming that AI was used strictly for structural and organizational assistance will be placed:</p>
+          <ul>
+            <li>In fine print on the copyright page and back matter of the publication.</li>
+            <li>In the closing credits of any film or visual adaptation.</li>
+          </ul>
+        </article>
+        <article>
+          <h3><span>3</span> Scaling Clause</h3>
+          <p>This policy adapts to organizational growth. During early-stage creative development, such as writing the initial novel, AI organizational support serves as a temporary efficiency multiplier for solo creators. As the project scales and human production staff (including editors, researchers, and production coordinators) are onboarded, reliance on AI tools will decrease proportionally, prioritizing human labor across all operational and creative workflows.</p>
+        </article>
+      </div>
+      <p class="fine-print">This ethics statement was drafted with the help of an AI tool (Gemini) from the author's own brainstormed rules, in line with the disclosure practice above.</p>
+    </section>
+
+    <!-- ===== 4. Behind the Story (Assignment 14: Curatorial Statement) ===== -->
+    <section id="behind-the-story" class="section">
+      <p class="section-num">IV</p>
+      <h2>Behind the Story</h2>
+      <p class="lede">What this is, how it was made, and who made it.</p>
+
+      <article class="curatorial">
+        <p class="dropcap">In a kingdom where magic is a crime, a child discovers she is made of it. This is the story of Elle, a young girl who awakens elemental powers in a land that shuns them, and who must turn that forbidden gift against the tyrant who rules her world. Her path is not a destiny handed down to her. It is power seized in the dark, with fire, water, earth and wind answering a girl who was taught to fear her own hands.</p>
+        <p>I chose a darker register on purpose. I wanted the weight of <em>The Lord of the Rings</em> and the ache of <em>Children of Blood and Bone</em>, not the gentle wonder of <em>Harry Potter</em>. In my world, magic costs something, and so does defiance. The overlord's reign is built on silence and fear, and Elle's rebellion begins as a secret long before it becomes a war.</p>
+        <p>I built this world through AI prompt art. I did not begin with a clear picture, only a vague feeling, so I asked AI to give it form. I generated image after image of different corners of the story, and each result worked like a mirror. Some showed me what I wanted, and others showed me what I didn't, which was just as useful. Through that cycle I worked out the style, the formatting, the look, the tone and the vibe, and watched a shapeless idea harden into something specific.</p>
+        <p>I want to be open about where AI sits in this work. It generated most of the artwork and visual design. It also polished my prompts. I would write what I was looking for, ask AI to sharpen it, and then tweak and edit the result myself until it matched what I saw in my head. It helped me find the style and tone I was after, and it helped me refine my thinking about the plot. But it did not write my story.</p>
+        <p>The plot, the characters and the final look of every scene are my decisions. Elle, her tyrant, the kingdom's hatred of magic and her reasons for fighting all came from me, and they are what give the work its meaning. The images are the visible surface, and the choices beneath them are the substance. AI was a lantern I carried through the dark, but I chose the path and where it ended.</p>
+        <p>I disclose this openly because I believe the honesty strengthens the work. A story about a girl claiming power she was told she should never have is, in its own way, about authorship. It asks you to know what you made and what you borrowed, and to stand behind both.</p>
+        <p class="signature">Daniel Magid-Slav</p>
+      </article>
+    </section>
+
+    <!-- ===== 5. Elle on the Big Screen (Assignment 9: Public Announcement) ===== -->
+    <section id="big-screen" class="section">
+      <p class="section-num">V</p>
+      <h2>Elle on the Big Screen</h2>
+      <p class="lede">The day the whispers became a headline: Elle's story announced as a novel with a screen adaptation.</p>
+
+      <p class="disclaimer" role="note"><strong>Fictional, AI-assisted announcement.</strong> This press release was created for an IST 130 class assignment. It is not a real announcement, and this project is not affiliated with or endorsed by Disney or Disney+.</p>
+
+      <div class="release">
+        <img src="assets/img/announcement-poster.jpg" alt="Promotional poster: a girl in a green cloak raises her hands as swirls of water and fire circle her and stones float overhead. Title reads Elemental, a novel and movie adaptation, Spring 2028.">
+        <article class="release-text">
+          <p class="release-flag">For immediate release</p>
+          <h3>Disney Announces <em>Ellemental</em>, a Fantasy Novel Launching Alongside a Disney+ Movie Adaptation in Spring 2028</h3>
+          <p class="release-deck">A young girl must embrace forbidden elemental magic to challenge an evil king and protect her kingdom.</p>
+          <p><span class="dateline">BURBANK, Calif.</span> Disney and Disney+ today announced <em>Ellemental</em>, an original fantasy novel debuting in spring 2028 alongside its Disney+ movie adaptation. The coordinated launch will introduce readers and viewers to a kingdom where magic is shunned and a young girl's hidden abilities could become its greatest hope.</p>
+          <p>Ruled by an evil king, the kingdom has learned to fear those who possess magic. When a young girl discovers she can harness the elements, she struggles to conceal the very abilities that make her extraordinary. But as the king's cruelty threatens those she loves, she must choose between the safety of remaining hidden and the danger of standing against him.</p>
+          <p>The novel will explore her awakening powers, unlikely friendships, and growing determination to confront injustice. The Disney+ adaptation will bring the adventure to the screen, inviting audiences to experience a world shaped by elemental magic.</p>
+          <blockquote class="quote">"<em>Ellemental</em> celebrates the courage to embrace what makes us different, even when the world tells us to hide it. Through this story, we want to inspire audiences to recognize their own strength and consider what becomes possible when courage overcomes fear."<cite>Head Creative Officer of Disney and Pixar (fictional spokesperson role)</cite></blockquote>
+          <p class="release-summary"><em>Ellemental</em> will launch as a novel and Disney+ movie adaptation in spring 2028. Exact release dates, publication details, and casting will be announced later.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== 6. Behind the Scenes: The Creation of Ellemental (Assignments 3 and 5: Style Guide and Visual Narrative) ===== -->
+    <section id="behind-the-scenes" class="section">
+      <p class="section-num">VI</p>
+      <h2>Behind the Scenes: The Creation of Ellemental</h2>
+      <p class="lede">The rules that keep Elle's world looking like itself: desert earth, sunset gold, and letters that feel carved by an older age.</p>
+
+      <h3 class="part">Part one: the style guide</h3>
+
+      <h3 class="sub">Color palette</h3>
+      <div class="swatches">
+        <div class="swatch" style="--c:#2D1A0C"><span class="chip"></span><b>Main</b><span>Dark brown</span><code>#2D1A0C</code></div>
+        <div class="swatch" style="--c:#7C532D"><span class="chip"></span><b>Supporting</b><span>Warm earth brown</span><code>#7C532D</code></div>
+        <div class="swatch" style="--c:#BA9261"><span class="chip"></span><b>Supporting</b><span>Gold sand</span><code>#BA9261</code></div>
+        <div class="swatch" style="--c:#CBAE82"><span class="chip"></span><b>Accent</b><span>Desert gold</span><code>#CBAE82</code></div>
+      </div>
+
+      <h3 class="sub">Type pairing</h3>
+      <div class="type-pair">
+        <div class="type-card">
+          <p class="type-sample heading-sample">Ellemental</p>
+          <p><b>Heading: Metamorphous.</b> Strange, magical and otherworldly.</p>
+        </div>
+        <div class="type-card">
+          <p class="type-sample body-sample">The elements belong to the Crown.</p>
+          <p><b>Body: Uncial Antiqua.</b> Ancient and occult.</p>
+        </div>
+      </div>
+
+      <h3 class="sub">Image rules</h3>
+      <ol class="rules">
+        <li><b>Mood.</b> Mystical and fantastical, while remaining mysterious and ominous.</li>
+        <li><b>Subject.</b> A female wanderer hoping to free her world, capable of using elemental powers.</li>
+        <li><b>Composition.</b> Rigid and fluid at once: shapes appear rigid, while the terrain meshes with everything around it so the world feels natural.</li>
+      </ol>
+
+      <h3 class="sub">The guide, applied</h3>
+      <div class="before-after">
+        <figure>
+          <img src="assets/img/style-original.jpg" alt="Original image: a lone figure sits among the roots of an enormous tree in a sepia forest.">
+          <figcaption>Before the guide: ominous, but undefined.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/cover-triumph-of-elle.jpg" alt="Revised image: the Ellemental book cover, a cloaked girl crossing rocky desert toward a spired fortress beneath golden light.">
+          <figcaption>After the guide: the palette, the type and the wanderer locked in.</figcaption>
+        </figure>
+      </div>
+
+      <h3 class="part">Part two: the visual narrative</h3>
+      <p>Three pieces that tell Elle's story from beginning to end.</p>
+      <div class="triptych">
+        <figure>
+          <img src="assets/img/narrative-1-struggle.jpg" alt="A young girl in a dark cloak learns to wield crackling elemental light beside a hooded mentor on a mountainous desert ledge with great trees.">
+          <figcaption><span class="act">I. The Struggle</span>Elle learns to command the elements beside a mentor whose face stays hidden, high in the mountainous desert.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/narrative-2-fight.jpg" alt="The girl hurls golden elemental fire across a desert throne room toward a hooded figure seated in shadow.">
+          <figcaption><span class="act">II. The Fight</span>In the desert throne room, she meets the hooded tyrant on his throne and answers his shadow magic with fire and wind.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/img/narrative-3-triumph.jpg" alt="The girl, wrapped in white linen with a halo of elemental light, looks down over a vast crowd in a palace square.">
+          <figcaption><span class="act">III. The Triumph</span>Wrapped in white linen and crowned by a halo of the elements, she looks out over a freed people.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-title">Ellemental</p>
+    <p>An IST 130 capstone concept by Daniel Magid-Slav.</p>
+    <p class="fine-print">AI disclosure: the story concept, plot and characters are the author's own. AI tools (ChatGPT, Gemini, Perplexity and Claude) were used to generate the artwork, polish prompts, and draft prose, posts, the press release and statements from the author's outlines and drafts. The announcement on this page is fictional and not affiliated with Disney.</p>
+    <a href="#top" class="back-top">Return to the top</a>
+  </footer>
+
+  <script src="js/chatbot.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
