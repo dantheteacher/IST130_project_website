@@ -10,5 +10,6 @@ A single-page website for *Ellemental*, a dystopian mystery-fantasy concept buil
 
 - `index.html`: the page
 - `css/style.css`: all styling
-- `js/main.js`: highlights the current section in the top bar
+- `js/main.js`: highlights the current section in the top bar as you scroll
+- `js/chatbot.js`: the Book of Knowledge roleplay chatbot (rule-based, runs in the browser)
 - `assets/img/`: artwork from the assignments, resized for the web

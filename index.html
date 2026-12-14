@@ -17,12 +17,12 @@
     <a class="brand" href="#top" aria-label="Back to top">Ellemental</a>
     <nav aria-label="Sections">
       <ul>
-        <li><a href="#origin-story">Origin Story</a></li>
-        <li><a href="#audience-touchpoint">Audience Touchpoint</a></li>
-        <li><a href="#public-announcement">Public Announcement</a></li>
-        <li><a href="#style-guide">Style Guide &amp; Visual Narrative</a></li>
-        <li><a href="#ethics-statement">Ethics Statement</a></li>
-        <li><a href="#curatorial-statement">Curatorial Statement</a></li>
+        <li><a href="#ellemental">Ellemental</a></li>
+        <li><a href="#book-of-knowledge">The Book of Knowledge</a></li>
+        <li><a href="#the-code">The Code</a></li>
+        <li><a href="#behind-the-story">Behind the Story</a></li>
+        <li><a href="#big-screen">Elle on the Big Screen</a></li>
+        <li><a href="#behind-the-scenes">Behind the Scenes: The Creation of Ellemental</a></li>
       </ul>
     </nav>
   </header>
@@ -33,17 +33,17 @@
       <p class="eyebrow">The elements belong to the Crown.</p>
       <h1>Ellemental</h1>
       <p class="hero-sub">Fire. Water. Earth. Wind.<br>They were gifts once. Now they are crimes.</p>
-      <a class="hero-cta" href="#origin-story">Hear the mountains whisper</a>
+      <a class="hero-cta" href="#ellemental">Hear the mountains whisper</a>
     </div>
     <img class="hero-img" src="assets/img/cover-triumph-of-elle.jpg" alt="Book cover for Ellemental: The Triumph of Elle. A cloaked girl stands on desert rock before a spired fortress as golden elemental light coils around her.">
   </section>
 
   <main>
 
-    <!-- ===== 1. Origin Story (Assignment 6) ===== -->
-    <section id="origin-story" class="section">
+    <!-- ===== 1. Ellemental (Assignment 6: Origin Story) ===== -->
+    <section id="ellemental" class="section">
       <p class="section-num">I</p>
-      <h2>The Origin Story</h2>
+      <h2>Ellemental</h2>
       <p class="lede">Told by Elle herself. An adventure fantasy set in a dystopian world of mystery, where the desert remembers what the King wants forgotten.</p>
 
       <article class="story">
@@ -75,29 +75,28 @@
         <p>One of the stones drifted toward my hand.</p>
         <p class="to-be-continued">The story continues&hellip;</p>
       </article>
-
-      <dl class="story-facts">
-        <div><dt>Narrator</dt><dd>Elle, a teenage girl with elemental powers</dd></div>
-        <div><dt>Tone</dt><dd>Adventure fantasy</dd></div>
-        <div><dt>Mood</dt><dd>Dystopian mystery-fantasy</dd></div>
-      </dl>
     </section>
 
-    <!-- ===== 2. Audience Touchpoint (Assignment 7) ===== -->
-    <section id="audience-touchpoint" class="section">
+    <!-- ===== 2. The Book of Knowledge (Assignment 7: Audience Touchpoint) ===== -->
+    <section id="book-of-knowledge" class="section">
       <p class="section-num">II</p>
-      <h2>The Audience Touchpoint</h2>
+      <h2>The Book of Knowledge</h2>
       <p class="lede">Outside the King's walls, readers can step into the story through an AI roleplay companion and a short series of posts. Every word of it is honest about what it is: a machine telling stories, not a person.</p>
 
-      <div class="chatbot">
+      <div class="chatbot" id="chatbot">
         <div class="chat-header">
           <span class="chat-dot" aria-hidden="true"></span>
-          <span>The Ellemental Companion</span>
-          <span class="ai-badge">AI</span>
+          <span id="chat-title">The Ellemental Companion</span>
+          <span class="ai-badge" title="You are talking to an AI, not a person">AI</span>
         </div>
-        <div class="chat-body">
-          <p class="bubble bot"><strong>Welcome, wanderer.</strong> Past the final bell, beyond the palace lights, the sands still keep their stories. I am an AI-powered roleplay companion, not a person. I can become any character you wish: a hooded rogue, a wise mentor, a girl who hears the earth call her name, or someone you create yourself. Choose who you will be, shape the story, and step outside the walls.</p>
-        </div>
+        <div class="chat-log" id="chat-log" aria-live="polite"></div>
+        <div class="chat-chips" id="chat-chips"></div>
+        <form class="chat-form" id="chat-form" autocomplete="off">
+          <label for="chat-input" class="visually-hidden">Message the companion</label>
+          <input id="chat-input" type="text" placeholder="Speak to the companion..." maxlength="300">
+          <button type="submit">Send</button>
+        </form>
+        <p class="chat-note">An AI roleplay companion that runs entirely in your browser. Nothing you type is saved or sent anywhere.</p>
       </div>
 
       <h3 class="sub">Questions travelers ask</h3>
@@ -150,10 +149,54 @@
       </div>
     </section>
 
-    <!-- ===== 3. Public Announcement (Assignment 9) ===== -->
-    <section id="public-announcement" class="section">
+    <!-- ===== 3. The Code (Assignment 12: Ethics Statement) ===== -->
+    <section id="the-code" class="section">
       <p class="section-num">III</p>
-      <h2>The Public Announcement</h2>
+      <h2>The Code</h2>
+      <p class="lede">The King hid the elements from his people. This project hides nothing. These are the rules for how AI may touch this story.</p>
+
+      <div class="ethics">
+        <article>
+          <h3><span>1</span> AI Use Policy</h3>
+          <p>AI tools are strictly prohibited from generating, inventing, or controlling core creative assets, including narrative plot lines, character arcs, thematic elements, or original dialogue. Human creators retain absolute authority over all creative, story, and artistic decisions. AI tool usage is restricted exclusively to administrative, organizational, and structural support, such as storyboarding organization, formatting outlines, and managing workflow schedules.</p>
+        </article>
+        <article>
+          <h3><span>2</span> Disclosure Practice</h3>
+          <p>We maintain total transparency regarding tool usage. Readers and viewers are explicitly informed that no AI was involved in the narrative or creative development of this project. A clear disclosure notice confirming that AI was used strictly for structural and organizational assistance will be placed:</p>
+          <ul>
+            <li>In fine print on the copyright page and back matter of the publication.</li>
+            <li>In the closing credits of any film or visual adaptation.</li>
+          </ul>
+        </article>
+        <article>
+          <h3><span>3</span> Scaling Clause</h3>
+          <p>This policy adapts to organizational growth. During early-stage creative development, such as writing the initial novel, AI organizational support serves as a temporary efficiency multiplier for solo creators. As the project scales and human production staff (including editors, researchers, and production coordinators) are onboarded, reliance on AI tools will decrease proportionally, prioritizing human labor across all operational and creative workflows.</p>
+        </article>
+      </div>
+      <p class="fine-print">This ethics statement was drafted with the help of an AI tool (Gemini) from the author's own brainstormed rules, in line with the disclosure practice above.</p>
+    </section>
+
+    <!-- ===== 4. Behind the Story (Assignment 14: Curatorial Statement) ===== -->
+    <section id="behind-the-story" class="section">
+      <p class="section-num">IV</p>
+      <h2>Behind the Story</h2>
+      <p class="lede">What this is, how it was made, and who made it.</p>
+
+      <article class="curatorial">
+        <p class="dropcap">In a kingdom where magic is a crime, a child discovers she is made of it. This is the story of Elle, a young girl who awakens elemental powers in a land that shuns them, and who must turn that forbidden gift against the tyrant who rules her world. Her path is not a destiny handed down to her. It is power seized in the dark, with fire, water, earth and wind answering a girl who was taught to fear her own hands.</p>
+        <p>I chose a darker register on purpose. I wanted the weight of <em>The Lord of the Rings</em> and the ache of <em>Children of Blood and Bone</em>, not the gentle wonder of <em>Harry Potter</em>. In my world, magic costs something, and so does defiance. The overlord's reign is built on silence and fear, and Elle's rebellion begins as a secret long before it becomes a war.</p>
+        <p>I built this world through AI prompt art. I did not begin with a clear picture, only a vague feeling, so I asked AI to give it form. I generated image after image of different corners of the story, and each result worked like a mirror. Some showed me what I wanted, and others showed me what I didn't, which was just as useful. Through that cycle I worked out the style, the formatting, the look, the tone and the vibe, and watched a shapeless idea harden into something specific.</p>
+        <p>I want to be open about where AI sits in this work. It generated most of the artwork and visual design. It also polished my prompts. I would write what I was looking for, ask AI to sharpen it, and then tweak and edit the result myself until it matched what I saw in my head. It helped me find the style and tone I was after, and it helped me refine my thinking about the plot. But it did not write my story.</p>
+        <p>The plot, the characters and the final look of every scene are my decisions. Elle, her tyrant, the kingdom's hatred of magic and her reasons for fighting all came from me, and they are what give the work its meaning. The images are the visible surface, and the choices beneath them are the substance. AI was a lantern I carried through the dark, but I chose the path and where it ended.</p>
+        <p>I disclose this openly because I believe the honesty strengthens the work. A story about a girl claiming power she was told she should never have is, in its own way, about authorship. It asks you to know what you made and what you borrowed, and to stand behind both.</p>
+        <p class="signature">Daniel Magid-Slav</p>
+      </article>
+    </section>
+
+    <!-- ===== 5. Elle on the Big Screen (Assignment 9: Public Announcement) ===== -->
+    <section id="big-screen" class="section">
+      <p class="section-num">V</p>
+      <h2>Elle on the Big Screen</h2>
       <p class="lede">The day the whispers became a headline: Elle's story announced as a novel with a screen adaptation.</p>
 
       <p class="disclaimer" role="note"><strong>Fictional, AI-assisted announcement.</strong> This press release was created for an IST 130 class assignment. It is not a real announcement, and this project is not affiliated with or endorsed by Disney or Disney+.</p>
@@ -169,16 +212,17 @@
           <p>The novel will explore her awakening powers, unlikely friendships, and growing determination to confront injustice. The Disney+ adaptation will bring the adventure to the screen, inviting audiences to experience a world shaped by elemental magic.</p>
           <blockquote class="quote">"<em>Ellemental</em> celebrates the courage to embrace what makes us different, even when the world tells us to hide it. Through this story, we want to inspire audiences to recognize their own strength and consider what becomes possible when courage overcomes fear."<cite>Head Creative Officer of Disney and Pixar (fictional spokesperson role)</cite></blockquote>
           <p class="release-summary"><em>Ellemental</em> will launch as a novel and Disney+ movie adaptation in spring 2028. Exact release dates, publication details, and casting will be announced later.</p>
-          <p class="release-end">###</p>
         </article>
       </div>
     </section>
 
-    <!-- ===== 4. Style Guide & Visual Narrative (Assignments 3 + 5) ===== -->
-    <section id="style-guide" class="section">
-      <p class="section-num">IV</p>
-      <h2>Style Guide &amp; Visual Narrative</h2>
+    <!-- ===== 6. Behind the Scenes: The Creation of Ellemental (Assignments 3 and 5: Style Guide and Visual Narrative) ===== -->
+    <section id="behind-the-scenes" class="section">
+      <p class="section-num">VI</p>
+      <h2>Behind the Scenes: The Creation of Ellemental</h2>
       <p class="lede">The rules that keep Elle's world looking like itself: desert earth, sunset gold, and letters that feel carved by an older age.</p>
+
+      <h3 class="part">Part one: the style guide</h3>
 
       <h3 class="sub">Color palette</h3>
       <div class="swatches">
@@ -219,7 +263,8 @@
         </figure>
       </div>
 
-      <h3 class="sub">Visual narrative: beginning, middle, end</h3>
+      <h3 class="part">Part two: the visual narrative</h3>
+      <p>Three pieces that tell Elle's story from beginning to end.</p>
       <div class="triptych">
         <figure>
           <img src="assets/img/narrative-1-struggle.jpg" alt="A young girl in a dark cloak learns to wield crackling elemental light beside a hooded mentor on a mountainous desert ledge with great trees.">
@@ -236,50 +281,6 @@
       </div>
     </section>
 
-    <!-- ===== 5. Ethics Statement (Assignment 12) ===== -->
-    <section id="ethics-statement" class="section">
-      <p class="section-num">V</p>
-      <h2>The Ethics Statement</h2>
-      <p class="lede">The King hid the elements from his people. This project hides nothing. These are the rules for how AI may touch this story.</p>
-
-      <div class="ethics">
-        <article>
-          <h3><span>1</span> AI Use Policy</h3>
-          <p>AI tools are strictly prohibited from generating, inventing, or controlling core creative assets, including narrative plot lines, character arcs, thematic elements, or original dialogue. Human creators retain absolute authority over all creative, story, and artistic decisions. AI tool usage is restricted exclusively to administrative, organizational, and structural support, such as storyboarding organization, formatting outlines, and managing workflow schedules.</p>
-        </article>
-        <article>
-          <h3><span>2</span> Disclosure Practice</h3>
-          <p>We maintain total transparency regarding tool usage. Readers and viewers are explicitly informed that no AI was involved in the narrative or creative development of this project. A clear disclosure notice confirming that AI was used strictly for structural and organizational assistance will be placed:</p>
-          <ul>
-            <li>In fine print on the copyright page and back matter of the publication.</li>
-            <li>In the closing credits of any film or visual adaptation.</li>
-          </ul>
-        </article>
-        <article>
-          <h3><span>3</span> Scaling Clause</h3>
-          <p>This policy adapts to organizational growth. During early-stage creative development, such as writing the initial novel, AI organizational support serves as a temporary efficiency multiplier for solo creators. As the project scales and human production staff (including editors, researchers, and production coordinators) are onboarded, reliance on AI tools will decrease proportionally, prioritizing human labor across all operational and creative workflows.</p>
-        </article>
-      </div>
-      <p class="fine-print">This ethics statement was drafted with the help of an AI tool (Gemini) from the author's own brainstormed rules, in line with the disclosure practice above.</p>
-    </section>
-
-    <!-- ===== 6. Curatorial Statement (Assignment 14) ===== -->
-    <section id="curatorial-statement" class="section">
-      <p class="section-num">VI</p>
-      <h2>The Curatorial Statement</h2>
-      <p class="lede">What this is, how it was made, and who made it.</p>
-
-      <article class="curatorial">
-        <p class="dropcap">In a kingdom where magic is a crime, a child discovers she is made of it. This is the story of Elle, a young girl who awakens elemental powers in a land that shuns them, and who must turn that forbidden gift against the tyrant who rules her world. Her path is not a destiny handed down to her. It is power seized in the dark, with fire, water, earth and wind answering a girl who was taught to fear her own hands.</p>
-        <p>I chose a darker register on purpose. I wanted the weight of <em>The Lord of the Rings</em> and the ache of <em>Children of Blood and Bone</em>, not the gentle wonder of <em>Harry Potter</em>. In my world, magic costs something, and so does defiance. The overlord's reign is built on silence and fear, and Elle's rebellion begins as a secret long before it becomes a war.</p>
-        <p>I built this world through AI prompt art. I did not begin with a clear picture, only a vague feeling, so I asked AI to give it form. I generated image after image of different corners of the story, and each result worked like a mirror. Some showed me what I wanted, and others showed me what I didn't, which was just as useful. Through that cycle I worked out the style, the formatting, the look, the tone and the vibe, and watched a shapeless idea harden into something specific.</p>
-        <p>I want to be open about where AI sits in this work. It generated most of the artwork and visual design. It also polished my prompts. I would write what I was looking for, ask AI to sharpen it, and then tweak and edit the result myself until it matched what I saw in my head. It helped me find the style and tone I was after, and it helped me refine my thinking about the plot. But it did not write my story.</p>
-        <p>The plot, the characters and the final look of every scene are my decisions. Elle, her tyrant, the kingdom's hatred of magic and her reasons for fighting all came from me, and they are what give the work its meaning. The images are the visible surface, and the choices beneath them are the substance. AI was a lantern I carried through the dark, but I chose the path and where it ended.</p>
-        <p>I disclose this openly because I believe the honesty strengthens the work. A story about a girl claiming power she was told she should never have is, in its own way, about authorship. It asks you to know what you made and what you borrowed, and to stand behind both.</p>
-        <p class="signature">Daniel Magid-Slav</p>
-      </article>
-    </section>
-
   </main>
 
   <footer class="site-footer">
@@ -289,6 +290,7 @@
     <a href="#top" class="back-top">Return to the top</a>
   </footer>
 
+  <script src="js/chatbot.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
