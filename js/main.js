@@ -34,3 +34,20 @@
   window.addEventListener('resize', update);
   update();
 })();
+
+// The Trials of Elle: the start button hands keyboard focus to the game.
+(function () {
+  const frame = document.getElementById('game-iframe');
+  const start = document.getElementById('game-start');
+  if (!frame || !start) return;
+  const focusGame = () => {
+    frame.focus();
+    try { frame.contentWindow.focus(); } catch (e) { /* focus still lands on the frame */ }
+  };
+  start.addEventListener('click', () => {
+    start.hidden = true;
+    focusGame();
+  });
+  // Clicking into the game while the overlay is gone also gives it the keys.
+  frame.addEventListener('load', () => { if (start.hidden) focusGame(); });
+})();
